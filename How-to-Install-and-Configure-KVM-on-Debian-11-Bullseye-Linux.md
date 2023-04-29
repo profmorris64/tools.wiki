@@ -189,3 +189,5 @@ Qemu KVM Virtual Machine on Debian 11 Bullseye
 Finally, you will have a booted virtual machine that can be controlled just like any physical computer using a keyboard and mouse.
 
 Install KVM virtual machine Debian 11 Bullseye
+
+https://linux.how2shout.com/how-to-install-and-configure-kvm-on-debian-11-bullseye-linux/
